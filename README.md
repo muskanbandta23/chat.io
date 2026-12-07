@@ -91,6 +91,11 @@ Make sure you have the [Heroku Toolbelt](https://toolbelt.heroku.com/) installed
 	$ heroku open
 	```
 
+### Deploying to ZopDay
+[![Deploy to ZopDay](https://zop.dev/deploytozopday-inkhard.svg)](https://zop.dev/zopday/app/deploy?repo=https://github.com/OmarElgabry/chat.io&name=chat-io&port=3000&db=mongodb&db=redis&env=dbHost%3D%7Bmongodb.host%7D&env=dbPort%3D%7Bmongodb.port%7D&env=dbUsername%3D%7Bmongodb.user%7D&env=dbPassword%3D%7Bmongodb.password%7D&env=dbName%3D%7Bmongodb.name%7D&env=REDIS_URL%3D%7Bredis.uri%7D&env=sessionSecret%3D%7Bmongodb.password%7D&env=NODE_ENV%3Dproduction&env=facebookClientID%3Dnone&env=facebookClientSecret%3Dnone&env=twitterConsumerKey%3Dnone&env=twitterConsumerSecret%3Dnone&utm_source=github&utm_medium=one_click&utm_content=chat-io)
+
+The button builds this repository and creates the MongoDB and Redis databases the app needs, then connects them for you (`dbHost`, `dbPort`, `dbUsername`, `dbPassword`, `dbName` and `REDIS_URL` are filled in, and `sessionSecret` gets a generated value). Facebook and Twitter login start with placeholder values: to use them, replace `facebookClientID`, `facebookClientSecret`, `twitterConsumerKey` and `twitterConsumerSecret` in the service's environment variables with your own (see [Facebook & Twitter](#facebook--twitter)).
+
 
 
 ## How It Works<a name="how-it-works"></a>
